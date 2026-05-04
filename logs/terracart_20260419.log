@@ -1,0 +1,82 @@
+[2026-04-19 00:01:53] INFO     database.connection → Connection pool created.
+[2026-04-19 00:01:53] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 00:02:17] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 00:53:34] INFO     database.connection → Connection pool created.
+[2026-04-19 00:53:34] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 00:53:57] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 01:06:06] INFO     database.connection → Connection pool created.
+[2026-04-19 01:06:06] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 01:06:30] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 01:13:18] INFO     services.order_service → Order #5 placed | user=10 type=purchase points=2090
+[2026-04-19 01:13:18] ERROR    database.connection → Query error: 1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`terracart_db`.`eco_rewards`, CONSTRAINT `eco_rewards_ibfk_2` FOREIGN KEY (`order_id`) REFERENCES `orders` (`id`))
+Query: INSERT INTO eco_rewards
+               (user_id, action, points, order_id, description)
+               VALUES (%s,%s,%s,%s,%s)
+Params: (10, 'purchase', 2090, 'Purchase of 5 item(s)', '')
+[2026-04-19 01:25:29] INFO     database.connection → Connection pool created.
+[2026-04-19 01:25:29] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 01:25:58] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 01:28:38] INFO     database.connection → Connection pool created.
+[2026-04-19 01:28:38] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 01:28:59] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 01:34:35] INFO     database.connection → Connection pool created.
+[2026-04-19 01:34:35] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 01:35:03] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 01:41:34] INFO     services.auth_service → User logged out: musfikur3276@gmail.com
+[2026-04-19 01:41:55] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-19 01:42:12] INFO     services.auth_service → User logged out: admin@terracart.com
+[2026-04-19 01:42:28] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 02:31:52] INFO     database.connection → Connection pool created.
+[2026-04-19 02:31:52] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 02:32:22] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 03:05:11] INFO     database.connection → Connection pool created.
+[2026-04-19 03:05:11] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 03:05:25] INFO     database.connection → Connection pool created.
+[2026-04-19 03:05:25] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 03:05:48] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 03:31:38] INFO     services.order_service → Order #6 placed | user=10 type=repair pending delivery
+[2026-04-19 03:31:38] ERROR    database.connection → Query error: 1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`terracart_db`.`eco_rewards`, CONSTRAINT `eco_rewards_ibfk_2` FOREIGN KEY (`order_id`) REFERENCES `orders` (`id`))
+Query: INSERT INTO eco_rewards
+               (user_id, action, points, order_id, description)
+               VALUES (%s,%s,%s,%s,%s)
+Params: (10, 'repair', 75, 'Repair request for Epson Printer', '')
+[2026-04-19 03:31:38] INFO     services.lifecycle_service → Lifecycle: product=22 → Repairing
+[2026-04-19 03:33:03] INFO     services.auth_service → User logged out: musfikur3276@gmail.com
+[2026-04-19 03:33:21] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-19 03:33:42] INFO     services.auth_service → User logged out: admin@terracart.com
+[2026-04-19 03:34:12] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 03:44:56] INFO     database.connection → Connection pool created.
+[2026-04-19 03:44:56] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 03:47:23] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 12:44:21] INFO     database.connection → Connection pool created.
+[2026-04-19 12:44:21] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 12:44:33] INFO     database.connection → Connection pool created.
+[2026-04-19 12:44:33] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 12:45:07] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 12:47:40] INFO     services.order_service → Order #7 placed | user=10 type=purchase pending delivery
+[2026-04-19 12:47:48] INFO     services.auth_service → User logged out: musfikur3276@gmail.com
+[2026-04-19 12:48:12] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-19 12:48:21] INFO     services.order_service → Awarded 500 eco points for delivered order #7
+[2026-04-19 12:48:28] INFO     services.auth_service → User logged out: admin@terracart.com
+[2026-04-19 12:48:46] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 12:49:45] INFO     services.order_service → Order #8 placed | user=10 type=repair pending delivery
+[2026-04-19 12:49:45] ERROR    database.connection → Query error: 1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`terracart_db`.`eco_rewards`, CONSTRAINT `eco_rewards_ibfk_2` FOREIGN KEY (`order_id`) REFERENCES `orders` (`id`))
+Query: INSERT INTO eco_rewards
+               (user_id, action, points, order_id, description)
+               VALUES (%s,%s,%s,%s,%s)
+Params: (10, 'repair', 75, 'Repair request for HP Printer', '')
+[2026-04-19 12:49:45] INFO     services.lifecycle_service → Lifecycle: product=21 → Repairing
+[2026-04-19 12:52:13] INFO     services.order_service → Order #9 placed | user=10 type=recycle pending delivery
+[2026-04-19 12:52:13] ERROR    database.connection → Query error: 1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`terracart_db`.`eco_rewards`, CONSTRAINT `eco_rewards_ibfk_2` FOREIGN KEY (`order_id`) REFERENCES `orders` (`id`))
+Query: INSERT INTO eco_rewards
+               (user_id, action, points, order_id, description)
+               VALUES (%s,%s,%s,%s,%s)
+Params: (10, 'recycle', 100, 'Recycle request for Sony WH-1000XM5', '')
+[2026-04-19 12:52:13] INFO     services.lifecycle_service → Lifecycle: product=3 → Recycled
+[2026-04-19 12:53:41] INFO     services.auth_service → User logged out: musfikur3276@gmail.com
+[2026-04-19 12:53:58] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-19 12:56:15] INFO     services.auth_service → User logged out: admin@terracart.com
+[2026-04-19 12:56:35] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-19 13:00:26] INFO     database.connection → Connection pool created.
+[2026-04-19 13:00:26] INFO     TerraCart → Updated existing products with images.
+[2026-04-19 13:00:49] INFO     services.auth_service → User logged in: musfikur3276@gmail.com

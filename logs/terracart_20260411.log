@@ -1,0 +1,68 @@
+[2026-04-11 16:06:33] INFO     database.connection → Connection pool created.
+[2026-04-11 16:09:46] INFO     database.connection → Connection pool created.
+[2026-04-11 16:10:23] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 16:12:54] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 16:14:01] INFO     database.connection → Connection pool created.
+[2026-04-11 16:16:29] INFO     database.connection → Connection pool created.
+[2026-04-11 16:16:29] INFO     services.auth_service → New user registered: test@example.com
+[2026-04-11 16:16:48] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 16:16:59] INFO     database.connection → Connection pool created.
+[2026-04-11 16:16:59] INFO     services.auth_service → New user registered: john@example.com
+[2026-04-11 16:17:07] INFO     database.connection → Connection pool created.
+[2026-04-11 16:17:13] INFO     database.connection → Connection pool created.
+[2026-04-11 16:17:14] INFO     services.auth_service → New user registered: testuser_1775902633@example.com
+[2026-04-11 16:17:39] INFO     database.connection → Connection pool created.
+[2026-04-11 16:18:33] INFO     database.connection → Connection pool created.
+[2026-04-11 16:18:34] INFO     services.auth_service → New user registered: alice@example.com
+[2026-04-11 16:18:34] INFO     services.auth_service → New user registered: diana123@example.com
+[2026-04-11 16:19:38] INFO     database.connection → Connection pool created.
+[2026-04-11 16:19:38] INFO     services.auth_service → New user registered: testuser@example.com
+[2026-04-11 16:19:38] INFO     services.auth_service → New user registered: johndoes@test.com
+[2026-04-11 16:20:06] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 16:20:31] INFO     database.connection → Connection pool created.
+[2026-04-11 16:20:31] DEBUG    services.auth_service → Registering user: name=New Test User, email=test_newuser_1775902831@example.com, phone=+1234567890
+[2026-04-11 16:20:31] INFO     services.auth_service → New user registered: test_newuser_1775902831@example.com (uid=9)
+[2026-04-11 16:20:55] INFO     database.connection → Connection pool created.
+[2026-04-11 16:22:08] DEBUG    services.auth_service → Registering user: name=Test User, email=test@example.com, phone=+880191234567
+[2026-04-11 16:22:08] INFO     database.connection → Connection pool created.
+[2026-04-11 16:22:22] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 16:23:14] INFO     database.connection → Connection pool created.
+[2026-04-11 16:23:35] INFO     database.connection → Connection pool created.
+[2026-04-11 16:25:28] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 16:25:49] INFO     database.connection → Connection pool created.
+[2026-04-11 16:27:06] DEBUG    services.auth_service → Registering user: name=Musfikur Zaman, email=musfikur3276@gmail.com, phone=01521756013
+[2026-04-11 16:27:07] INFO     services.auth_service → New user registered: musfikur3276@gmail.com (uid=10)
+[2026-04-11 16:27:29] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-11 16:36:07] INFO     services.auth_service → User logged out: musfikur3276@gmail.com
+[2026-04-11 16:37:47] INFO     database.connection → Connection pool created.
+[2026-04-11 16:38:15] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-11 16:48:34] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 16:50:21] INFO     database.connection → Connection pool created.
+[2026-04-11 16:50:56] INFO     database.connection → Connection pool created.
+[2026-04-11 16:50:56] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-11 16:51:03] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 16:51:10] INFO     database.connection → Connection pool created.
+[2026-04-11 16:51:10] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-11 16:51:17] INFO     database.connection → Connection pool created.
+[2026-04-11 16:51:17] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-11 16:52:06] INFO     database.connection → Connection pool created.
+[2026-04-11 16:55:03] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 16:59:01] INFO     database.connection → Connection pool created.
+[2026-04-11 16:59:51] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-11 17:01:10] INFO     services.order_service → Order #1 placed | user=10 type=purchase
+[2026-04-11 17:01:21] INFO     services.auth_service → User logged out: musfikur3276@gmail.com
+[2026-04-11 17:03:13] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-11 17:05:57] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 17:06:33] INFO     database.connection → Connection pool created.
+[2026-04-11 17:09:46] INFO     database.connection → Connection pool created.
+[2026-04-11 17:12:40] INFO     database.connection → Connection pool created.
+[2026-04-11 17:14:38] INFO     database.connection → Connection pool created.
+[2026-04-11 17:17:06] DEBUG    services.auth_service → Registering user: name=Umar Ali, email=umar.ali11@gmail.com, phone=01846912609
+[2026-04-11 17:17:06] INFO     services.auth_service → New user registered: umar.ali11@gmail.com (uid=11)
+[2026-04-11 17:17:33] INFO     services.auth_service → User logged in: umar.ali11@gmail.com
+[2026-04-11 17:35:18] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 17:40:54] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 17:45:22] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 17:49:26] INFO     services.auth_service → User logged out: x@x.com
+[2026-04-11 17:50:28] INFO     database.connection → Connection pool created.
+[2026-04-11 17:51:30] INFO     services.auth_service → User logged in: musfikur3276@gmail.com

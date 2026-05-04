@@ -1,0 +1,74 @@
+[2026-04-12 02:27:18] INFO     database.connection → Connection pool created.
+[2026-04-12 02:28:35] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-12 02:32:14] INFO     services.auth_service → User logged out: musfikur3276@gmail.com
+[2026-04-12 13:35:17] INFO     database.connection → Connection pool created.
+[2026-04-12 13:35:17] INFO     TerraCart → Demo products seeded.
+[2026-04-12 13:35:51] INFO     database.connection → Connection pool created.
+[2026-04-12 13:39:47] INFO     database.connection → Connection pool created.
+[2026-04-12 13:41:02] INFO     database.connection → Connection pool created.
+[2026-04-12 13:47:36] INFO     database.connection → Connection pool created.
+[2026-04-12 13:49:36] INFO     database.connection → Connection pool created.
+[2026-04-12 13:50:39] DEBUG    services.auth_service → Registering user: name=Parveg Islam, email=parvegislam5@gmail.com, phone=01708040802
+[2026-04-12 13:50:47] DEBUG    services.auth_service → Registering user: name=Parveg Islam, email=parvegislam5@gmail.com, phone=01708040802
+[2026-04-12 13:50:47] INFO     services.auth_service → New user registered: parvegislam5@gmail.com (uid=2)
+[2026-04-12 13:51:15] INFO     services.auth_service → User logged in: parvegislam5@gmail.com
+[2026-04-12 13:54:59] INFO     services.auth_service → User logged out: parvegislam5@gmail.com
+[2026-04-12 13:56:14] INFO     database.connection → Connection pool created.
+[2026-04-12 15:20:05] INFO     database.connection → Connection pool created.
+[2026-04-12 15:23:07] INFO     services.auth_service → User logged in: parvegislam5@gmail.com
+[2026-04-12 15:34:10] INFO     database.connection → Connection pool created.
+[2026-04-12 15:34:44] INFO     services.auth_service → User logged in: parvegislam5@gmail.com
+[2026-04-12 15:37:42] INFO     database.connection → Connection pool created.
+[2026-04-12 15:50:05] INFO     database.connection → Connection pool created.
+[2026-04-12 15:53:39] INFO     database.connection → Connection pool created.
+[2026-04-12 15:59:32] ERROR    database.connection → DB connection error: 1049 (42000): Unknown database 'ecoshop_db'
+[2026-04-12 15:59:32] ERROR    database.connection → DB connection error: 1049 (42000): Unknown database 'ecoshop_db'
+[2026-04-12 15:59:32] ERROR    Eco Shop → DB init error: 1049 (42000): Unknown database 'ecoshop_db'
+[2026-04-12 15:59:36] ERROR    database.connection → DB connection error: 1049 (42000): Unknown database 'ecoshop_db'
+[2026-04-12 15:59:40] ERROR    database.connection → DB connection error: 1049 (42000): Unknown database 'ecoshop_db'
+[2026-04-12 15:59:40] ERROR    database.connection → DB connection error: 1049 (42000): Unknown database 'ecoshop_db'
+[2026-04-12 15:59:40] ERROR    Eco Shop → DB init error: 1049 (42000): Unknown database 'ecoshop_db'
+[2026-04-12 15:59:58] ERROR    database.connection → DB connection error: 1049 (42000): Unknown database 'ecoshop_db'
+[2026-04-12 16:00:07] INFO     database.connection → Connection pool created.
+[2026-04-12 16:23:24] INFO     database.connection → Connection pool created.
+[2026-04-12 16:30:28] INFO     database.connection → Connection pool created.
+[2026-04-12 23:09:35] INFO     database.connection → Connection pool created.
+[2026-04-12 23:10:10] INFO     services.auth_service → User logged in: parvegislam5@gmail.com
+[2026-04-12 23:12:15] INFO     services.order_service → Order #1 placed | user=2 type=purchase
+[2026-04-12 23:12:42] INFO     database.connection → Connection pool created.
+[2026-04-12 23:15:34] INFO     database.connection → Connection pool created.
+[2026-04-12 23:19:33] INFO     database.connection → Connection pool created.
+[2026-04-12 23:19:33] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:20:29] INFO     database.connection → Connection pool created.
+[2026-04-12 23:20:29] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:22:24] INFO     database.connection → Connection pool created.
+[2026-04-12 23:22:24] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:22:32] INFO     database.connection → Connection pool created.
+[2026-04-12 23:22:32] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:24:44] INFO     database.connection → Connection pool created.
+[2026-04-12 23:24:44] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:26:28] INFO     database.connection → Connection pool created.
+[2026-04-12 23:26:28] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:33:59] INFO     database.connection → Connection pool created.
+[2026-04-12 23:33:59] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:34:06] INFO     database.connection → Connection pool created.
+[2026-04-12 23:34:06] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:35:39] INFO     database.connection → Connection pool created.
+[2026-04-12 23:35:39] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:42:53] INFO     database.connection → Connection pool created.
+[2026-04-12 23:42:53] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:43:15] INFO     database.connection → Connection pool created.
+[2026-04-12 23:43:15] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:43:24] INFO     database.connection → Connection pool created.
+[2026-04-12 23:43:24] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:44:30] INFO     database.connection → Connection pool created.
+[2026-04-12 23:44:30] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:45:59] INFO     database.connection → Connection pool created.
+[2026-04-12 23:45:59] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:47:47] INFO     database.connection → Connection pool created.
+[2026-04-12 23:49:13] INFO     database.connection → Connection pool created.
+[2026-04-12 23:49:13] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:49:28] INFO     database.connection → Connection pool created.
+[2026-04-12 23:49:28] INFO     TerraCart → Updated existing products with images.
+[2026-04-12 23:51:43] INFO     database.connection → Connection pool created.
+[2026-04-12 23:51:43] INFO     TerraCart → Updated existing products with images.

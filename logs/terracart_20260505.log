@@ -1,0 +1,45 @@
+[2026-05-05 01:58:09] INFO     database.connection → Connection pool created.
+[2026-05-05 01:58:09] INFO     TerraCart → Updated existing products with images.
+[2026-05-05 02:00:21] ERROR    TerraCart → DB init error: '_tkinter.tkapp' object has no attribute '_seed_demo_products'
+[2026-05-05 02:00:24] INFO     database.connection → Connection pool created.
+[2026-05-05 02:04:40] INFO     database.connection → Connection pool created.
+[2026-05-05 02:04:40] INFO     TerraCart → Database schema initialized.
+[2026-05-05 02:08:46] INFO     database.connection → Connection pool created.
+[2026-05-05 02:08:46] INFO     TerraCart → Database schema initialized.
+[2026-05-05 02:09:24] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-05-05 02:11:52] INFO     database.connection → Connection pool created.
+[2026-05-05 02:11:52] INFO     TerraCart → Database schema initialized.
+[2026-05-05 02:47:02] INFO     database.connection → Connection pool created.
+[2026-05-05 02:47:02] INFO     TerraCart → Database schema initialized.
+[2026-05-05 02:48:16] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-05-05 02:50:28] INFO     database.connection → Connection pool created.
+[2026-05-05 02:50:28] INFO     TerraCart → Database schema initialized.
+[2026-05-05 02:50:57] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-05-05 02:53:16] INFO     database.connection → Connection pool created.
+[2026-05-05 02:53:16] INFO     TerraCart → Database schema initialized.
+[2026-05-05 02:59:13] INFO     database.connection → Connection pool created.
+[2026-05-05 02:59:13] INFO     TerraCart → Database schema initialized.
+[2026-05-05 02:59:31] INFO     database.connection → Connection pool created.
+[2026-05-05 02:59:31] INFO     TerraCart → Database schema initialized.
+[2026-05-05 03:00:42] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-05-05 03:09:53] INFO     database.connection → Connection pool created.
+[2026-05-05 03:09:53] INFO     TerraCart → Database schema initialized.
+[2026-05-05 03:10:18] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-05-05 03:11:37] INFO     services.order_service → Order #6 placed | user=2 type=purchase pending delivery
+[2026-05-05 03:18:18] INFO     database.connection → Connection pool created.
+[2026-05-05 03:18:18] INFO     TerraCart → Database schema initialized.
+[2026-05-05 03:19:06] INFO     database.connection → Connection pool created.
+[2026-05-05 03:19:06] INFO     TerraCart → Database schema initialized.
+[2026-05-05 03:19:34] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-05-05 03:25:17] INFO     database.connection → Connection pool created.
+[2026-05-05 03:25:17] INFO     TerraCart → Database schema initialized.
+[2026-05-05 03:25:43] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-05-05 03:31:45] INFO     database.connection → Connection pool created.
+[2026-05-05 03:31:45] INFO     TerraCart → Database schema initialized.
+[2026-05-05 03:32:24] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-05-05 03:39:15] INFO     database.connection → Connection pool created.
+[2026-05-05 03:39:15] INFO     TerraCart → Database schema initialized.
+[2026-05-05 03:39:36] INFO     database.connection → Connection pool created.
+[2026-05-05 03:39:36] INFO     TerraCart → Database schema initialized.
+[2026-05-05 03:40:25] INFO     database.connection → Connection pool created.
+[2026-05-05 03:40:25] INFO     TerraCart → Database schema initialized.

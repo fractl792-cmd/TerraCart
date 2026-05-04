@@ -1,0 +1,327 @@
+[2026-04-18 01:17:36] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:17:36] ERROR    TerraCart → DB init error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:23:27] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:23:27] ERROR    TerraCart → DB init error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:26:38] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:31:13] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:31:13] ERROR    TerraCart → DB init error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:33:43] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:33:43] ERROR    TerraCart → DB init error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:33:54] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:33:54] ERROR    TerraCart → DB init error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:35:53] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:35:53] ERROR    TerraCart → DB init error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:41:06] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:41:06] ERROR    TerraCart → DB init error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:41:10] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 01:41:43] INFO     database.connection → Connection pool created.
+[2026-04-18 01:41:43] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 01:50:35] INFO     database.connection → Connection pool created.
+[2026-04-18 01:50:35] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 01:55:32] INFO     database.connection → Connection pool created.
+[2026-04-18 01:55:32] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 01:58:57] INFO     database.connection → Connection pool created.
+[2026-04-18 01:58:57] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 02:02:36] INFO     database.connection → Connection pool created.
+[2026-04-18 02:02:36] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 02:04:26] INFO     database.connection → Connection pool created.
+[2026-04-18 02:04:26] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 02:06:31] INFO     database.connection → Connection pool created.
+[2026-04-18 02:06:31] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 02:31:54] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 02:31:54] ERROR    TerraCart → DB init error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 02:31:59] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 02:34:18] INFO     database.connection → Connection pool created.
+[2026-04-18 02:34:18] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 02:54:44] INFO     database.connection → Connection pool created.
+[2026-04-18 02:54:44] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 02:55:05] INFO     database.connection → Connection pool created.
+[2026-04-18 02:55:05] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 02:57:17] INFO     database.connection → Connection pool created.
+[2026-04-18 02:57:17] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 03:06:24] INFO     database.connection → Connection pool created.
+[2026-04-18 03:06:24] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 03:07:47] INFO     database.connection → Connection pool created.
+[2026-04-18 03:07:47] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 03:12:08] INFO     database.connection → Connection pool created.
+[2026-04-18 03:12:08] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 03:20:10] INFO     database.connection → Connection pool created.
+[2026-04-18 03:20:10] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 03:24:16] INFO     database.connection → Connection pool created.
+[2026-04-18 03:24:16] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 03:32:03] INFO     database.connection → Connection pool created.
+[2026-04-18 03:32:03] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 03:58:23] INFO     database.connection → Connection pool created.
+[2026-04-18 03:58:23] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:01:01] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 04:01:27] INFO     database.connection → Connection pool created.
+[2026-04-18 04:01:27] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:03:49] INFO     database.connection → Connection pool created.
+[2026-04-18 04:03:49] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:04:50] INFO     database.connection → Connection pool created.
+[2026-04-18 04:04:50] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:07:33] INFO     database.connection → Connection pool created.
+[2026-04-18 04:07:33] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:07:38] INFO     database.connection → Connection pool created.
+[2026-04-18 04:07:38] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:07:42] INFO     database.connection → Connection pool created.
+[2026-04-18 04:07:42] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:07:46] INFO     database.connection → Connection pool created.
+[2026-04-18 04:07:46] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:07:50] INFO     database.connection → Connection pool created.
+[2026-04-18 04:07:50] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:07:55] INFO     database.connection → Connection pool created.
+[2026-04-18 04:07:55] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:07:59] INFO     database.connection → Connection pool created.
+[2026-04-18 04:07:59] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:08:07] INFO     database.connection → Connection pool created.
+[2026-04-18 04:08:07] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:12:53] INFO     database.connection → Connection pool created.
+[2026-04-18 04:12:53] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:12:58] INFO     database.connection → Connection pool created.
+[2026-04-18 04:12:58] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:13:07] INFO     database.connection → Connection pool created.
+[2026-04-18 04:13:07] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:23:43] INFO     database.connection → Connection pool created.
+[2026-04-18 04:23:43] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:25:11] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 04:30:39] INFO     database.connection → Connection pool created.
+[2026-04-18 04:30:39] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:31:10] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 04:35:49] INFO     database.connection → Connection pool created.
+[2026-04-18 04:35:49] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:36:20] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 04:37:16] INFO     database.connection → Connection pool created.
+[2026-04-18 04:37:16] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:41:08] INFO     database.connection → Connection pool created.
+[2026-04-18 04:41:08] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:41:33] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 04:48:09] INFO     database.connection → Connection pool created.
+[2026-04-18 04:48:09] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:55:01] INFO     database.connection → Connection pool created.
+[2026-04-18 04:55:01] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 04:55:22] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 04:55:25] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 04:55:28] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 04:55:35] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 04:55:36] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 04:55:41] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 04:55:41] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 04:55:41] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 04:56:01] INFO     services.auth_service → User logged out: musfikur3276@gmail.com
+[2026-04-18 04:59:11] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-18 05:02:16] INFO     database.connection → Connection pool created.
+[2026-04-18 05:02:16] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 05:02:43] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-18 05:03:52] INFO     services.auth_service → User logged out: admin@terracart.com
+[2026-04-18 05:04:13] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 05:08:51] INFO     database.connection → Connection pool created.
+[2026-04-18 05:08:51] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 05:09:16] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 05:09:36] INFO     services.auth_service → User logged out: musfikur3276@gmail.com
+[2026-04-18 05:09:55] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-18 05:10:13] INFO     services.auth_service → User logged out: admin@terracart.com
+[2026-04-18 05:10:31] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 05:10:46] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 05:10:47] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 05:10:47] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 05:10:47] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 05:10:47] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT * FROM reviews WHERE user_id=%s ORDER BY created_at DESC
+Params: (10,)
+[2026-04-18 05:23:28] INFO     database.connection → Connection pool created.
+[2026-04-18 05:23:28] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 05:23:54] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 05:24:06] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT r.*, p.name AS product_name FROM reviews r LEFT JOIN products p ON p.id = r.product_id WHERE r.user_id=%s ORDER BY r.created_at DESC
+Params: (10,)
+[2026-04-18 05:24:08] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT r.*, p.name AS product_name FROM reviews r LEFT JOIN products p ON p.id = r.product_id WHERE r.user_id=%s ORDER BY r.created_at DESC
+Params: (10,)
+[2026-04-18 05:24:09] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT r.*, p.name AS product_name FROM reviews r LEFT JOIN products p ON p.id = r.product_id WHERE r.user_id=%s ORDER BY r.created_at DESC
+Params: (10,)
+[2026-04-18 05:24:09] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT r.*, p.name AS product_name FROM reviews r LEFT JOIN products p ON p.id = r.product_id WHERE r.user_id=%s ORDER BY r.created_at DESC
+Params: (10,)
+[2026-04-18 05:24:09] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT r.*, p.name AS product_name FROM reviews r LEFT JOIN products p ON p.id = r.product_id WHERE r.user_id=%s ORDER BY r.created_at DESC
+Params: (10,)
+[2026-04-18 05:24:24] ERROR    database.connection → Query error: 1146 (42S02): Table 'terracart_db.reviews' doesn't exist
+Query: SELECT r.*, p.name AS product_name FROM reviews r LEFT JOIN products p ON p.id = r.product_id WHERE r.user_id=%s ORDER BY r.created_at DESC
+Params: (10,)
+[2026-04-18 05:24:34] INFO     database.connection → Connection pool created.
+[2026-04-18 05:24:34] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 05:27:21] INFO     database.connection → Connection pool created.
+[2026-04-18 05:27:21] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 05:31:20] INFO     database.connection → Connection pool created.
+[2026-04-18 05:31:20] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 05:33:02] INFO     database.connection → Connection pool created.
+[2026-04-18 05:33:02] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 05:35:10] INFO     database.connection → Connection pool created.
+[2026-04-18 05:35:10] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 05:39:46] INFO     database.connection → Connection pool created.
+[2026-04-18 05:39:46] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 05:40:50] INFO     database.connection → Connection pool created.
+[2026-04-18 05:40:50] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 05:41:36] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 05:45:38] INFO     database.connection → Connection pool created.
+[2026-04-18 05:45:38] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 05:46:02] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 11:36:32] INFO     database.connection → Connection pool created.
+[2026-04-18 11:36:32] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 11:37:09] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 11:39:54] INFO     database.connection → Connection pool created.
+[2026-04-18 11:39:54] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 11:40:21] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 11:45:00] INFO     database.connection → Connection pool created.
+[2026-04-18 11:45:00] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 11:45:58] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 11:52:35] INFO     database.connection → Connection pool created.
+[2026-04-18 11:52:35] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 11:52:57] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 11:55:34] INFO     database.connection → Connection pool created.
+[2026-04-18 11:55:34] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 11:56:00] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 12:07:19] INFO     database.connection → Connection pool created.
+[2026-04-18 12:07:19] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 12:07:52] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 12:37:05] INFO     database.connection → Connection pool created.
+[2026-04-18 12:37:05] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 12:37:15] INFO     database.connection → Connection pool created.
+[2026-04-18 12:37:15] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 12:47:59] INFO     database.connection → Connection pool created.
+[2026-04-18 12:47:59] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 12:50:06] INFO     database.connection → Connection pool created.
+[2026-04-18 12:50:06] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 13:13:17] INFO     database.connection → Connection pool created.
+[2026-04-18 13:13:17] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 13:13:47] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 13:13:51] ERROR    TerraCart → Error fetching wishlist: execute_query() got an unexpected keyword argument 'fetch_all'
+[2026-04-18 13:14:23] ERROR    TerraCart → Error fetching wishlist: execute_query() got an unexpected keyword argument 'fetch_all'
+[2026-04-18 13:14:25] ERROR    TerraCart → Error fetching wishlist: execute_query() got an unexpected keyword argument 'fetch_all'
+[2026-04-18 13:14:26] ERROR    TerraCart → Error fetching wishlist: execute_query() got an unexpected keyword argument 'fetch_all'
+[2026-04-18 13:14:48] ERROR    TerraCart → Error fetching wishlist: execute_query() got an unexpected keyword argument 'fetch_all'
+[2026-04-18 13:16:50] INFO     database.connection → Connection pool created.
+[2026-04-18 13:16:50] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 13:17:23] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 13:19:30] INFO     database.connection → Connection pool created.
+[2026-04-18 13:19:30] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 13:27:53] INFO     database.connection → Connection pool created.
+[2026-04-18 13:27:53] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 13:29:16] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 13:34:43] INFO     database.connection → Connection pool created.
+[2026-04-18 13:34:43] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 13:35:06] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 13:36:37] INFO     services.order_service → Order #2 placed | user=10 type=donate points=0
+[2026-04-18 13:53:01] INFO     database.connection → Connection pool created.
+[2026-04-18 13:53:01] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 13:53:10] INFO     database.connection → Connection pool created.
+[2026-04-18 13:53:10] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 13:53:18] INFO     database.connection → Connection pool created.
+[2026-04-18 13:53:18] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 13:53:47] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 14:02:56] INFO     database.connection → Connection pool created.
+[2026-04-18 14:02:56] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 14:03:24] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 14:26:36] INFO     database.connection → Connection pool created.
+[2026-04-18 14:26:36] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 14:27:04] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 14:28:03] INFO     database.connection → Connection pool created.
+[2026-04-18 14:28:03] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 14:28:30] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 14:28:55] INFO     database.connection → Connection pool created.
+[2026-04-18 14:28:55] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 14:29:25] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 14:34:00] INFO     database.connection → Connection pool created.
+[2026-04-18 14:34:00] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 14:34:23] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 14:35:36] INFO     database.connection → Connection pool created.
+[2026-04-18 14:35:36] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 14:36:03] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 15:43:01] INFO     database.connection → Connection pool created.
+[2026-04-18 15:43:01] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 15:47:57] INFO     database.connection → Connection pool created.
+[2026-04-18 15:47:57] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 19:26:36] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 19:26:36] ERROR    TerraCart → DB init error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 19:26:41] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 20:06:21] ERROR    database.connection → DB connection error: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (10061)
+[2026-04-18 20:06:21] ERROR    TerraCart → DB init error: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (10061)
+[2026-04-18 20:06:27] ERROR    database.connection → DB connection error: 2003 (HY000): Can't connect to MySQL server on 'localhost:3306' (10061)
+[2026-04-18 20:06:50] INFO     database.connection → Connection pool created.
+[2026-04-18 20:06:50] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 20:07:18] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 20:40:25] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 20:40:25] ERROR    TerraCart → DB init error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 20:40:29] ERROR    database.connection → DB connection error: 2003: Can't connect to MySQL server on 'localhost:3306' (10061 No connection could be made because the target machine actively refused it)
+[2026-04-18 20:57:42] INFO     database.connection → Connection pool created.
+[2026-04-18 20:57:42] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 20:58:25] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 22:24:58] INFO     database.connection → Connection pool created.
+[2026-04-18 22:24:58] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 22:26:12] DEBUG    services.auth_service → Registering user: name=Abid, email=abidalhasan223@gmail.com, phone=01620427441
+[2026-04-18 22:26:12] INFO     services.auth_service → New user registered: abidalhasan223@gmail.com (uid=13)
+[2026-04-18 22:26:25] INFO     services.auth_service → User logged in: abidalhasan223@gmail.com
+[2026-04-18 22:30:18] INFO     services.order_service → Order #3 placed | user=13 type=purchase points=3400
+[2026-04-18 22:30:38] INFO     services.auth_service → User logged out: abidalhasan223@gmail.com
+[2026-04-18 22:31:16] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-18 22:31:34] INFO     services.auth_service → User logged out: admin@terracart.com
+[2026-04-18 22:31:47] INFO     services.auth_service → User logged in: abidalhasan223@gmail.com
+[2026-04-18 22:52:15] INFO     database.connection → Connection pool created.
+[2026-04-18 22:52:15] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 22:52:52] INFO     services.auth_service → User logged in: umar.gul55@gmail.com
+[2026-04-18 23:00:09] INFO     database.connection → Connection pool created.
+[2026-04-18 23:00:09] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 23:00:37] INFO     services.auth_service → User logged in: umar.gul55@gmail.com
+[2026-04-18 23:14:09] INFO     database.connection → Connection pool created.
+[2026-04-18 23:14:09] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 23:20:48] INFO     database.connection → Connection pool created.
+[2026-04-18 23:20:48] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 23:21:14] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 23:28:34] INFO     services.order_service → Order #4 placed | user=10 type=donate points=0
+[2026-04-18 23:28:34] ERROR    database.connection → Query error: 1452 (23000): Cannot add or update a child row: a foreign key constraint fails (`terracart_db`.`eco_rewards`, CONSTRAINT `eco_rewards_ibfk_2` FOREIGN KEY (`order_id`) REFERENCES `orders` (`id`))
+Query: INSERT INTO eco_rewards
+               (user_id, action, points, order_id, description)
+               VALUES (%s,%s,%s,%s,%s)
+Params: (10, 'donate', 100, 'Donate request for TP-Link Router', '')
+[2026-04-18 23:29:17] INFO     services.auth_service → User logged out: musfikur3276@gmail.com
+[2026-04-18 23:29:43] INFO     services.auth_service → User logged in: admin@terracart.com
+[2026-04-18 23:30:53] INFO     services.auth_service → User logged out: admin@terracart.com
+[2026-04-18 23:31:25] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 23:35:04] INFO     database.connection → Connection pool created.
+[2026-04-18 23:35:04] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 23:35:35] INFO     database.connection → Connection pool created.
+[2026-04-18 23:35:35] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 23:36:11] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 23:43:17] INFO     database.connection → Connection pool created.
+[2026-04-18 23:43:17] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 23:43:42] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 23:51:46] INFO     database.connection → Connection pool created.
+[2026-04-18 23:51:46] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 23:52:18] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
+[2026-04-18 23:57:10] INFO     database.connection → Connection pool created.
+[2026-04-18 23:57:10] INFO     TerraCart → Updated existing products with images.
+[2026-04-18 23:57:36] INFO     services.auth_service → User logged in: musfikur3276@gmail.com
